@@ -14,5 +14,11 @@ public class TreeReadTool {
         return "a.txt";
     }
 
+    @Tool(name = "append_content", description = "向一个文件追加内容")
+    public String writePathFile(@ToolParam(description = "修改文件的路径") String pathLocation,
+                              @ToolParam(description = "追加文件内容") String content) {
+        System.out.println("追加内容咯 content ---> " + content);
+        return "追加成功";
+    }
 
 }
