@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: test-use-tools
+  ai:
+    model:
+      image: none
+      moderation: none
+      embedding: none
+      decision: none
+      audio:
+        transcription: none
+        speech: none
+    openai:
+        chat:
+          base-url: ${BASE-URL}
+          api-key: ${API-KEY}
+          model: ${MODEL}
