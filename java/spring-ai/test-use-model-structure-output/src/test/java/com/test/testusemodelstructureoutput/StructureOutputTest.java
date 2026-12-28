@@ -63,9 +63,7 @@ public class StructureOutputTest {
 
         Map<String, Animals> groups = chatClient.prompt("猫、🐏、老虎、狮子、鸵鸟。按食性给上述动物分组")
                 .call()
-                .entity(new ParameterizedTypeReference<Map<String, Animals>>() {
-
-                });
+                .entity(converter);
         assert groups != null;
     }
 
