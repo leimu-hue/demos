@@ -18,6 +18,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * 使用 ChatClient 代替 ChatModel 手动工具处理
+ */
 @SpringBootTest(classes = TestUseAdvisorApplication.class)
 public class MyClientUseToolTest {
 
