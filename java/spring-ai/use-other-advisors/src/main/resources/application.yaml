@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: test-use-other-advisors
+  ai:
+    model:
+      image: none
+      moderation: none
+      embedding: none
+      decision: none
+      audio:
+        transcription: none
+        speech: none
+    openai:
+      chat:
+        base-url: ${BASE-URL}
+        api-key: ${API-KEY}
+        model: ${MODEL}
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
